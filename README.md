@@ -10,7 +10,7 @@ Built an end-to-end marketing analytics dashboard to analyze Facebook & Instagra
 ✔ Interactive Power BI visuals
 ✔ Marketing ROI insights
 
-
+____________________________________________________________________________________________________________________________________________
 
 1. Project Title : Meta Ad Performance Analysis Dashboard
 2. Project Overview : 
